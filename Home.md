@@ -1,5 +1,3 @@
-Welcome to the go-wire wiki!
+This is not the wiki.
 
-This wiki is only to stage documents before they are ultimately added to the docs/* folder.
-
-Feel free to add more documentation here, and we'll take care of the rest.
+The wiki is here: http://github.com/tendermint/go-wire/wiki
